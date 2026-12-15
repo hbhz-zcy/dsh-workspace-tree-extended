@@ -1,0 +1,63 @@
+{
+  "name": "dsh-workspace-tree-extended",
+  "version": "0.1.0",
+  "description": "Adds the Workspace Tree (extended) grouping option to the DSH sidebar, merging all registered Workspaces under one virtual root folder.",
+  "license": "MIT",
+  "author": "hbhz-zcy",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hbhz-zcy/dsh-workspace-tree-extended.git"
+  },
+  "homepage": "https://github.com/hbhz-zcy/dsh-workspace-tree-extended#readme",
+  "bugs": {
+    "url": "https://github.com/hbhz-zcy/dsh-workspace-tree-extended/issues"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "src",
+    "test",
+    "scripts",
+    "locale/*.json",
+    "icon.svg",
+    "assets",
+    "screenshots.json",
+    "LICENSE",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-api-workspace-controller",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

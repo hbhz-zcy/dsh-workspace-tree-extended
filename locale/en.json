@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Extended workspace tree",
+    "description": "Adds the Workspace Tree (extended) grouping option to the sidebar. It merges all registered Workspaces and their Sessions under one virtual root folder by directory path. Single-child chains of structural folders compress into one path-labelled node (for example C:/Users/computer), structural labels are dimmed, and real Workspaces keep their original names. Ungrouped Sessions stay separate and the sorting and archived-Session filters keep working. Choose View options > Group by > Workspace Tree (extended). Turning the plugin off restores the built-in workspace sidebar."
+  }
+}
